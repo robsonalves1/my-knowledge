@@ -7,9 +7,9 @@
 ## Summary
 
 A beginner-friendly introduction to SQL that builds up from simple queries to more advanced topics. The book teaches SQL through a sample database and many short exercises, so each concept is practiced right after it is explained. It covers the core language used across most relational databases, and notes where vendors differ.
-
+<!--
 ## Key points
-
+-->
 <!-- - **SELECT, FROM, WHERE:** the basic shape of a query. Choose columns, pick the table, filter the rows.
 - **Filtering:** conditions can be combined with AND, OR, and NOT, and compared using ranges, lists (IN), and pattern matching (LIKE). NULL needs special handling because it is not equal to anything, not even another NULL.
 - **Joins:** combine rows from several tables using related columns. Inner joins keep only matching rows, while outer joins also keep rows without a match.
@@ -23,7 +23,7 @@ A beginner-friendly introduction to SQL that builds up from simple queries to mo
 - **Views:** saved queries that behave like tables, handy for hiding complexity or limiting what users can see.
 - **Metadata:** databases describe themselves, so you can query information about tables and columns. -->
 
-## Examples
+## Notes
 
 <!-- Queries I wrote myself to practice the ideas above (the table names are made up for the example):
 
@@ -54,16 +54,19 @@ SELECT id,
        END AS order_size
 FROM orders;
 ``` -->
+<!--
 
 ## My takeaways
 
-<!-- - Practice every chapter's concepts on a real database, not just by reading.
+ - Practice every chapter's concepts on a real database, not just by reading.
 - Remember the order of thinking: FROM and JOIN first, then WHERE, then GROUP BY, then HAVING, then SELECT.
-- Be careful with NULL in comparisons and aggregates. -->
+- Be careful with NULL in comparisons and aggregates. 
 
 ## Questions / next steps
 
-<!-- - When is a subquery better than a join, and the other way around?
+- When is a subquery better than a join, and the other way around?
 - Learn how to read a query plan to understand why a query is slow.
 - Set up a local database (SQLite or PostgreSQL) and load the book's sample data.
-- Move on to window functions and common table expressions (CTEs) after finishing the book. -->
+- Move on to window functions and common table expressions (CTEs) after finishing the book. 
+
+-->

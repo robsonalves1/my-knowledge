@@ -7,8 +7,9 @@
 ## Summary
 
 A beginner-friendly guide to Git that explains both the commands and the ideas behind them. Instead of memorizing commands, the book aims to build a clear mental model of how Git tracks changes, so the commands make sense and mistakes are easier to fix. It also covers working with remote repositories and collaborating with others on platforms like GitHub.
-
+<!--
 ## Key points
+-->
 
 <!-- - **Version control:** Git records the history of a project, so you can see what changed, when, and go back if something breaks.
 - **Three areas:** changes move from the working directory, to the staging area, to the repository. Understanding these three places explains most of Git's behavior.
