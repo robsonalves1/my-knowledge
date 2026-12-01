@@ -54,17 +54,21 @@ git merge add-login-page
 git remote add origin https://github.com/yourname/knowledge.git
 git push -u origin main
 ``` -->
+<!--
 
 ## My takeaways
 
-<!-- - Commit small and often, with messages that explain why, not just what.
+- Commit small and often, with messages that explain why, not just what.
 - Check `git status` and `git diff` before every commit.
 - Never rewrite history on a branch other people are using.
-- Use `.gitignore` from the start so secrets never get committed. -->
+- Use `.gitignore` from the start so secrets never get committed.
 
 ## Questions / next steps
 
-<!-- - When should I use rebase instead of merge?
+- When should I use rebase instead of merge?
 - Practice resolving merge conflicts on a throwaway repository.
 - Learn how to use `git stash` to set work aside temporarily.
-- Try the pull request workflow on a real project, even if it's just my own. -->
+- Try the pull request workflow on a real project, even if it's just my own. 
+
+-->
+
