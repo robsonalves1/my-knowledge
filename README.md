@@ -66,7 +66,7 @@ What I still don't understand or want to explore.
 - **Practice over theory.** Where possible, I include examples I have tried myself.
 - **Review.** I revisit old notes and improve them as my understanding grows.
 - **No secrets.** No passwords, API keys, or personal data are ever committed.
-
+<!--
 ## Index
 
 Notes will be listed here as the repository grows.
@@ -76,6 +76,8 @@ Notes will be listed here as the repository grows.
 | Books | _coming soon_ |
 | Courses | _coming soon_ |
 | Topics | _coming soon_ |
+
+-->
 
 ## Credits
 
