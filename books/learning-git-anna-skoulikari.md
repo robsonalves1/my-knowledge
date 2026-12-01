@@ -10,13 +10,6 @@ A beginner-friendly guide to Git that explains both the commands and the ideas b
 
 ## Key points
 
-- If your local repository is behind the remote repository, git pull performs a fast-forward, with no merge and no conflicts. This only holds if you have no local commits that the remote doesn't have.
-- git pull will refuse to run if an untracked file in your working directory has the same path as a file the pull would bring in, because it would overwrite your local copy. Other untracked files don't block the pull.
-
-``` bash
-git pull
-```
-
 <!-- - **Version control:** Git records the history of a project, so you can see what changed, when, and go back if something breaks.
 - **Three areas:** changes move from the working directory, to the staging area, to the repository. Understanding these three places explains most of Git's behavior.
 - **Commits:** a commit is a snapshot of the project at a point in time. Small commits with clear messages make history easy to follow.
@@ -27,7 +20,15 @@ git pull
 - **Ignoring files:** a `.gitignore` file keeps build output, dependencies, and secrets out of the repository.
 - **Collaboration workflows:** branches and pull requests let teams review changes before they are merged. -->
 
-## Examples
+## Notes
+
+# Git Pull Basics: Fast-Forward and Untracked Files
+- If your local repository is behind the remote repository, git pull performs a fast-forward, with no merge and no conflicts. This only holds if you have no local commits that the remote doesn't have.
+- git pull will refuse to run if an untracked file in your working directory has the same path as a file the pull would bring in, because it would overwrite your local copy. Other untracked files don't block the pull.
+
+``` bash
+git pull
+```
 
 <!-- Commands I use to practice the basic cycle:
 
