@@ -20,19 +20,11 @@ stack *stack_create() {
 }
 
 bool stack_is_empty(stack *s) {
-    if (s->top == 0) {
-        return true;
-    } else {
-        return false;
-    }
+    return s->top == 0;
 }
 
 bool stack_is_full(stack *s) {
-    if (s->top == MAX - 1) {
-        return true;
-    } else {
-        return false;
-    }
+    return s->top == (MAX - 1);
 }
 
 void stack_push(stack *s, int elem) {
