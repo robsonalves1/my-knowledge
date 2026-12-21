@@ -38,7 +38,7 @@ git checkout <branch-name>
 
 #### Sync local repository with remote
 
-- git pull it's the same 'git fetch origin' followed by 'git merge origin/main'
+- git pull it's the same `git fetch origin` followed by `git merge origin/main`
 
 ``` bash
 git pull origin main
