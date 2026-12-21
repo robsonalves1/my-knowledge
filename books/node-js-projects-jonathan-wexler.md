@@ -1,0 +1,11 @@
+# Node.js Projects
+
+**Source:** Book, *Node.js Projects* by Jonathan Wexler (O'Reilly)
+<!-- **Date:** 2026-12-21
+**Status:** reading -->
+
+## Summary
+
+A hands-on guide to building backend applications with Node.js through a series of self-contained projects, including content aggregators, password managers, web scrapers and an AI-powered learning assistant. Rather than stopping at simple web servers, the book aims to get readers thinking like engineers, with attention to architecture, clean code, security and iterative design. It covers asynchronous programming and API design using tools such as Fastify, MongoDB, Redis, JWT and Google's Gemini API.
+
+## Notes

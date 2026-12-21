@@ -1,8 +1,8 @@
 # Learning Git
 
 **Source:** Book, *Learning Git* by Anna Skoulikari (O'Reilly)
-**Date:** 2026-11-19
-**Status:** reading
+<!-- **Date:** 2026-11-19
+**Status:** reading -->
 
 ## Summary
 

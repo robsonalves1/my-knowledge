@@ -1,8 +1,8 @@
 # Learning SQL
 
 **Source:** Book, *Learning SQL* by Alan Beaulieu (O'Reilly)
-**Date:** 2026-11-19
-**Status:** reading
+<!-- **Date:** 2026-11-19
+**Status:** reading -->
 
 ## Summary
 
@@ -44,7 +44,6 @@ example:
 SELECT DATE_ADD(CURRENT_DATE(), INTERVAL 5 DAY)
 ```
 
-
 Common Interval Types
 | Interval name | Description                                  |
 |---------------|----------------------------------------------|
@@ -58,6 +57,14 @@ Common Interval Types
 | hour_second   | Number of hours, minutes, and seconds, separated by “:” |
 | year_month    | Number of years and months, separated by “-” |
 
+- `DATEDIFF()`
+- Take two date values and determine the numbers of intervals between two dates
+- Switching the the second argument to first return a negative number
+
+``` sql
+SELECT DATEDIFF('2019-09-03', '2019-06-21');
+```
+<!--
 ## My takeaways
 
  - Practice every chapter's concepts on a real database, not just by reading.
