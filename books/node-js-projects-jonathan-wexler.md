@@ -10,9 +10,9 @@ A hands-on guide to building backend applications with Node.js through a series 
 
 ## Notes
 
-### Scalability with clustering <!-- page 10 --> 
+### &rarr; Scalability with clustering <!-- page 10 --> 
 - Node can handle large workloads with clustering
 
-Analogy:
-> Clustering is like opening multiple checkout counters in a busy supermarket. Each counter (Node instance) serves customers (requests) independently.
-> The manager (load balancer) directs each customer to the next available counter.
+1. Analogy:
+    > Clustering is like opening multiple checkout counters in a busy supermarket. Each counter (Node instance) serves customers (requests) independently.
+    > The manager (load balancer) directs each customer to the next available counter.

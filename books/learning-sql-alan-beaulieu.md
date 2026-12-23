@@ -18,15 +18,15 @@ Chapter 7
 
 - MySQL server will attempt to convert string into date 
 
-1. ex.: 
+
     ``` sql
     UPDATE rental
     SET return_date = '2019-09-17 15:30:00'
     WHERE rental_id = 9999;
     ```
 
-2. MySQL is quite lenient about separators used between components
-    ```
+- MySQL is quite lenient about separators used between components
+    ``` text
     '2019-09-17 15:30:00'
     '2019/09/17 15:30:00'
     '2019,09,17,15,30,00'
@@ -62,7 +62,6 @@ Chapter 7
 - Take two date values and determine the numbers of intervals between two dates
 - Switching the the second argument to first return a negative number
 
-1. ex.:
     ``` sql
     SELECT DATEDIFF('2019-09-03', '2019-06-21'); -> 74
     ```
@@ -70,7 +69,6 @@ Chapter 7
 ### &rarr; `EXTRACT()`
 -  You can extract from the selected element
 
-1. ex.:
     ``` sql
     SELECT EXTRACT(YEAR FROM '2019-09-17 15:30:00');
     ```

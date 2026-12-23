@@ -10,40 +10,48 @@ A beginner-friendly guide to Git that explains both the commands and the ideas b
 s
 ## Notes
 
-### Git Pull Basics: Fast-Forward and Untracked Files
+Extra Chapters
+--- 
+
+### &rarr; `git pull`
 - If your local repository is behind the remote repository, git pull performs a fast-forward, with no merge and no conflicts. This only holds if you have no local commits that the remote doesn't have.
 - git pull will refuse to run if an untracked file in your working directory has the same path as a file the pull would bring in, because it would overwrite your local copy. Other untracked files don't block the pull.
 
-``` bash
-git pull
-```
+    ``` bash
+    git pull
+    ```
 
-### Braches on Github
-#### Checks the branchs
+### &rarr; `git branch`
+- Checks the branchs
 
-``` bash
-git branch
-```
+    ``` bash
+    git branch
+    ```
 
-#### Create a new branch
+### &rarr; `git branch <branch-name`
+- Create a new branch
 
-``` bash
-git branch <branch-name>
-```
-#### Switch to new branch
+    ``` bash
+    git branch <branch-name>
+    ```
 
-``` bash
-git checkout <branch-name>
-```
+### &rarr; `git checkout <branch-name`
+- Switch to new branch
 
-#### Sync local repository with remote
+    ``` bash
+    git checkout <branch-name>
+    ```
 
+### &rarr; `git pull origin main`
+- Sync local repository with remote
 - git pull it's the same `git fetch origin` followed by `git merge origin/main`
 
-``` bash
-git pull origin main
-```
-
+    ``` bash
+    git pull origin main
+                │     └────────▶ <branch-name>
+                │
+                └────────▶ <remote-shortname>
+    ```
 
 
 
