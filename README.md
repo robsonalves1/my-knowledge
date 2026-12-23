@@ -50,13 +50,10 @@ Every note follows a simple format:
 ## Summary
 The main idea in a few sentences, in my own words.
 
-## Examples
-Code or real-world examples.
+## Notes
 
-## My takeaways
-
-## Questions / next steps
-What I still don't understand or want to explore.
+<!-- ## Questions / next steps
+What I still don't understand or want to explore. -->
 ```
 
 ## Principles
