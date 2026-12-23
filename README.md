@@ -52,9 +52,9 @@ The main idea in a few sentences, in my own words.
 
 ## Notes
 
+```
 <!-- ## Questions / next steps
 What I still don't understand or want to explore. -->
-```
 
 ## Principles
 
