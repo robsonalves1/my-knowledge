@@ -40,3 +40,18 @@ A hands-on guide to building backend applications with Node.js through a series 
 
     writeFileSync("./test.txt", "Hello, World!");
     ```
+
+### Extra Chapters
+--- 
+
+- the following code example:
+    ``` javascript
+    const { name, number, email} = this;
+    ```
+
+- is similar to this:
+    ``` javascript
+    const name = this.name;
+    const number = this.number;
+    const email = this.email;
+    ```
