@@ -10,7 +10,7 @@ A beginner-friendly guide to Git that explains both the commands and the ideas b
 s
 ## Notes
 
-Extra Chapters
+### Extra Chapters
 --- 
 
 ### &rarr; `git pull`

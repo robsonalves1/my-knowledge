@@ -10,9 +10,33 @@ A hands-on guide to building backend applications with Node.js through a series 
 
 ## Notes
 
+### Chapter 1
+--- 
+
 ### &rarr; Scalability with clustering <!-- page 10 --> 
 - Node can handle large workloads with clustering
 
 1. Analogy:
     > Clustering is like opening multiple checkout counters in a busy supermarket. Each counter (Node instance) serves customers (requests) independently.
     > The manager (load balancer) directs each customer to the next available counter.
+
+### Chapter 2
+--- 
+
+### &rarr; writeFileSync(path, data)
+- Creates a file synchronously, if it not yet exist, and saves the data to that file.
+
+    ``` JavaScript
+    import {writeFileSync} from 'fs';
+
+    writeFileSync("./test.txt", "Hello, World!");
+    ```
+
+### &rarr; writeFileSync(path, data)
+- Append data to a file synchronously, if it not yet exist.
+
+    ``` JavaScript
+    import {writeFileSync} from 'fs';
+
+    writeFileSync("./test.txt", "Hello, World!");
+    ```

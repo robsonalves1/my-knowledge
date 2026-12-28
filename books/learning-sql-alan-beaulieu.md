@@ -11,7 +11,7 @@ A introduction to SQL that builds up from simple queries to more advanced topics
 ## Notes
 
  
-Chapter 7
+### Chapter 7
 --- 
 
 ### &rarr; Conversion of strings into dates
