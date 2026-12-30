@@ -41,6 +41,24 @@ A hands-on guide to building backend applications with Node.js through a series 
     writeFileSync("./test.txt", "Hello, World!");
     ```
 
+### Chapter 3
+--- 
+
+### &rarr; Server-side rendering using Embedded JavaScript(ESJ)
+
+- It's possible to render content with .ejs files
+- `<%= %>` You can print content
+- `<% %>`  You can execute JavaScript code
+- ex.:
+
+    ``` html
+    <div>
+        <%const day = new Date().getDay() %>
+        <% const daysObj = days[day] %>
+        <h2><%= daysObj.toUpperCase() %></h2>
+    </div>
+    ```
+
 ### Extra Chapters
 --- 
 
